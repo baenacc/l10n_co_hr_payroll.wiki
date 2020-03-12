@@ -1,0 +1,1 @@
+Cómo se cálcula una nómina básica en Colombia.
